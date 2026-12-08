@@ -5,27 +5,21 @@
 Established in 2014 in Tianjin, Huixinghai Technology (Tianjin) Co., Ltd., is a national high-tech enterprise specializing in low-altitude economy and unmanned intelligence. We go beyond single-device sales — integrating three core businesses: UAV mission equipment, intelligent robots, and high-precision surveying & mapping, delivering end-to-end one-stop unmanned intelligent solutions for global B2B customers.
 
 <p dir="auto">
-  <a href="https://twitter.com/FoxtechRobot" rel="nofollow">
-    <img alt="Twitter" src="https://img.shields.io/badge/-white?style=flat&logo=x&logoColor=black&labelColor=white&color=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.youtube.com/@foxtechrobot" rel="nofollow">
-    <img alt="YouTube" src="https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.facebook.com/foxtechrobot" rel="nofollow">
-    <img alt="Facebook" src="https://img.shields.io/badge/facebook-%231877F2?style=flat&labelColor=231877F2&logo=facebook&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.instagram.com/foxtech_robot" rel="nofollow">
-    <img alt="Instagram" src="https://img.shields.io/badge/Instagram-%23FF0069?style=flat&logo=instagram&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.linkedin.com/company/foxtechrobot/" rel="nofollow">
-    <img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=flat&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.tiktok.com/@foxtechrobot" rel="nofollow">
-    <img alt="TikTok" src="https://img.shields.io/badge/TikTok-%23000000?style=flat&logo=tiktok&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="mailto:844219958@qq.com">
-    <img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white" style="max-width: 100%;">
-  </a>
-</p>
+  <a href="https://twitter.com/FoxtechRobot" rel="nofollow"><img alt="Twitter" src="https://img.shields.io/badge/-white?style=flat&logo=x&logoColor=black&labelColor=white&color=white" style="max-width: 100%;"></a>
+  <a href="https://www.youtube.com/@foxtechrobot" rel="nofollow"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white" style="max-width: 100%;"></a><a href="https://www.facebook.com/foxtechrobot" rel="nofollow"><img alt="Facebook" src="https://img.shields.io/badge/facebook-%231877F2?style=flat&labelColor=231877F2&logo=facebook&logoColor=white" style="max-width: 100%;"></a><a href="https://www.instagram.com/foxtech_robot" rel="nofollow"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%23FF0069?style=flat&logo=instagram&logoColor=white" style="max-width: 100%;"></a><a href="https://www.linkedin.com/company/foxtechrobot/" rel="nofollow"><img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=flat&logoColor=white" style="max-width: 100%;"></a><a href="https://www.tiktok.com/@foxtechrobot" rel="nofollow"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-%23000000?style=flat&logo=tiktok&logoColor=white" style="max-width: 100%;"></a><a href="mailto:844219958@qq.com"><img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white" style="max-width: 100%;"></a></p>
 
 ---
+
+## Open source projects
+| Package | Description |
+|---------|-------------|
+| [openarmx_description](#1-openarmx_description) | Robot URDF/Xacro description and 3D models |
+| [openarmx_ros2](#2-openarmx_ros2) | Core ROS 2 library and bringup configuration (meta-package) |
+| [openarmx_motor_manager](#3-openarmx_motor_manager) | GUI-based motor management and CAN interface tool |
+| [openarmx_teleop_bimanual](#4-openarmx_teleop_bimanual) | Arm-to-arm dual-arm teleoperation |
+| [openarmx_teleop_exo](#5-openarmx_teleop_exo) | Exoskeleton device teleoperation bridge |
+| [openarmx_teleop_vr](#6-openarmx_teleop_vr) | VR controller teleoperation pipeline |
+| [openarmx_teleop_vr_apk](#7-openarmx_teleop_vr_apk) | VR device-side bridge APK installer |
+| [openarmx_tools](#8-openarmx_tools) | Debugging, teaching, and parameter tuning toolkit |
+| [openarmx_vla](#9-openarmx_vla) | VLA data collection, model training, and online inference |
+| [openclaw_skill_openarmx_motion_player](#10-openclaw_skill_openarmx_motion_player) | OpenClaw natural-language motion playback skill |
