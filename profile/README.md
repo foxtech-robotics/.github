@@ -7,11 +7,9 @@ Established in 2014 in Tianjin, Huixinghai Technology (Tianjin) Co., Ltd., is a 
 <p dir="auto">
   <a href="https://twitter.com/FoxtechRobot" rel="nofollow">
     <img alt="Twitter" src="https://img.shields.io/badge/-white?style=flat&logo=x&logoColor=black&labelColor=white&color=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.youtube.com/@foxtechrobot" rel="nofollow">
+  </a><a href="https://www.youtube.com/@foxtechrobot" rel="nofollow">
     <img alt="YouTube" src="https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white" style="max-width: 100%;">
-  </a>
-  <a href="https://www.facebook.com/foxtechrobot" rel="nofollow">
+  </a><a href="https://www.facebook.com/foxtechrobot" rel="nofollow">
     <img alt="Facebook" src="https://img.shields.io/badge/facebook-%231877F2?style=flat&labelColor=231877F2&logo=facebook&logoColor=white" style="max-width: 100%;">
   </a>
   <a href="https://www.instagram.com/foxtech_robot" rel="nofollow">
