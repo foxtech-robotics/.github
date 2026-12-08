@@ -35,5 +35,4 @@ Established in 2014 in Tianjin, Huixinghai Technology (Tianjin) Co., Ltd., is a 
 ## Partners
 <p dir="auto">
   <a href="https://github.com/openarmx/openarmx"><img alt="Foxtech Store" src="https://img.shields.io/badge/OpenarmX-888888?style=flat" style="max-width: 100%;"></a>
-  <a href="https://github.com/openarmx/openarmx"><img alt="Foxtech Store" src="https://img.shields.io/badge/OpenFlex-888888?style=flat" style="max-width: 100%;"></a>
 </p>
