@@ -1,1 +1,1 @@
-abc
+Established in 2014 in Tianjin, Huixinghai Technology (Tianjin) Co., Ltd., is a national high-tech enterprise specializing in low-altitude economy and unmanned intelligence. We go beyond single-device sales — integrating three core businesses: UAV mission equipment, intelligent robots, and high-precision surveying & mapping, delivering end-to-end one-stop unmanned intelligent solutions for global B2B customers.
