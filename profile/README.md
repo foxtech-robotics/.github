@@ -31,3 +31,9 @@ Established in 2014 in Tianjin, Huixinghai Technology (Tianjin) Co., Ltd., is a 
 | [openarmx_tools](#8-openarmx_tools) | Debugging, teaching, and parameter tuning toolkit |
 | [openarmx_vla](#9-openarmx_vla) | VLA data collection, model training, and online inference |
 | [openclaw_skill_openarmx_motion_player](#10-openclaw_skill_openarmx_motion_player) | OpenClaw natural-language motion playback skill |
+
+## Partners
+<p dir="auto">
+  <a href="https://github.com/openarmx/openarmx"><img alt="Foxtech Store" src="https://img.shields.io/badge/OpenarmX-888888?style=flat" style="max-width: 100%;"></a>
+  <a href="https://github.com/openarmx/openarmx"><img alt="Foxtech Store" src="https://img.shields.io/badge/OpenFlex-888888?style=flat" style="max-width: 100%;"></a>
+</p>
