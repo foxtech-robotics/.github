@@ -2,7 +2,7 @@
   <img src="img/logo.png" alt="Foxtech Robot" width="600">
 </p>
 
-Founded in 2014 and headquartered in Huayuan Science and Technology Park within Tianjin National Independent Innovation Demonstration Zone, FOXTECH ROBOT is a national high-tech enterprise specializing in cutting-edge embodied AI and intelligent robotics. We are committed to building an embodied intelligence ecosystem underpinned by deep hardware-software synergy, delivering highly reliable, open, user-friendly, full-stack integrated robotic products and scenario-specific solutions for universities, research institutes, top AI laboratories and industrial clients worldwide.
+FOXTECH ROBOT, which was founded in 2014 and headquartered in Huayuan Science and Technology Park within Tianjin National Independent Innovation Demonstration Zone, is a national high-tech enterprise that specializes in cutting-edge embodied AI and intelligent robotics. We are committed to building an embodied intelligence ecosystem underpinned by deep hardware-software synergy, delivering highly reliable, open, user-friendly, full-stack integrated robotic products and scenario-specific solutions for universities, research institutes, top AI laboratories and industrial clients worldwide.
 
 With profound insights into the embodied closed loop of "perception-decision-action", FOXTECH ROBOT has built a comprehensive product portfolio covering complete embodied robot systems, mobile chassis (wheeled / tracked), composite robotic arm teaching and manipulation platforms, as well as multi-modal multi-sensor fusion payloads. To address key pain points in real-world deployment of embodied intelligence — including complicated cross-component joint debugging, poor environmental generalization and insufficient hardware reliability — we provide end-to-end integrated hardware and software delivery solutions ranging from low-level drivers (ROS / ROS 2), environmental simulation and high-precision motion control to secondary development SDKs. Our products are widely deployed for embodied AI algorithm validation, advanced research and education, precision industrial inspection, special unmanned operations and intelligent tasks in complex environments.
 
@@ -23,6 +23,8 @@ With profound insights into the embodied closed loop of "perception-decision-act
 ## Open source projects
 | Package | Description |
 |---------|-------------|
+| [Agility-Robotic-Arm](https://github.com/foxtech-robotics/Agility-Robotic-Arm) | Agility series robots information |
+| [foxtech-robotics](https://github.com/foxtech-robotics/foxtech-robotics) | Foxtech Robot Quick Navigation |
 | [openarmx_description](#1-openarmx_description) | Robot URDF/Xacro description and 3D models |
 | [openarmx_ros2](#2-openarmx_ros2) | Core ROS 2 library and bringup configuration (meta-package) |
 | [openarmx_motor_manager](#3-openarmx_motor_manager) | GUI-based motor management and CAN interface tool |
