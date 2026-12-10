@@ -13,7 +13,7 @@ With profound insights into the embodied closed loop of "perception-decision-act
   <a href="https://www.instagram.com/foxtech_robot?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=badge" rel="nofollow"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-%23FF0069?style=flat&logo=instagram&logoColor=white" style="max-width: 100%;"></a>
   <a href="https://www.linkedin.com/company/foxtechrobot?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=badge" rel="nofollow"><img alt="Linkedin" src="https://img.shields.io/badge/LinkedIn-%230A66C2?style=flat&logoColor=white" style="max-width: 100%;"></a>
   <a href="https://www.tiktok.com/@foxtechrobot?utm_source=github&utm_medium=foxtech-robotics&utm_campaign=badge" rel="nofollow"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-%23000000?style=flat&logo=tiktok&logoColor=white" style="max-width: 100%;"></a>
-  <a href="mailto:844219958@qq.com"><img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white" style="max-width: 100%;"></a>
+  <a href="mailto:support1@foxtechrobot.com"><img alt="Email" src="https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white" style="max-width: 100%;"></a>
   <a href="https://store.foxtech.com/search.php?category=&search_query=openarm&section=product&utm_source=github&utm_medium=foxtech-robotics&utm_campaign=badge"><img alt="Foxtech Store" src="https://img.shields.io/badge/Foxtech_Store-FF8800?style=flat" style="max-width: 100%;"></a>
   
 </p>
