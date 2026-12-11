@@ -23,18 +23,19 @@ With profound insights into the embodied closed loop of "perception-decision-act
 ## Open source projects
 | Package | Description |
 |---------|-------------|
-| [Agility-Robotic-Arm](https://github.com/foxtech-robotics/Agility-Robotic-Arm) | Agility series robots information |
 | [foxtech-robotics](https://github.com/foxtech-robotics/foxtech-robotics) | Foxtech Robot Quick Navigation |
-| [openarmx_description](#1-openarmx_description) | Robot URDF/Xacro description and 3D models |
-| [openarmx_ros2](#2-openarmx_ros2) | Core ROS 2 library and bringup configuration (meta-package) |
-| [openarmx_motor_manager](#3-openarmx_motor_manager) | GUI-based motor management and CAN interface tool |
-| [openarmx_teleop_bimanual](#4-openarmx_teleop_bimanual) | Arm-to-arm dual-arm teleoperation |
-| [openarmx_teleop_exo](#5-openarmx_teleop_exo) | Exoskeleton device teleoperation bridge |
-| [openarmx_teleop_vr](#6-openarmx_teleop_vr) | VR controller teleoperation pipeline |
-| [openarmx_teleop_vr_apk](#7-openarmx_teleop_vr_apk) | VR device-side bridge APK installer |
-| [openarmx_tools](#8-openarmx_tools) | Debugging, teaching, and parameter tuning toolkit |
-| [openarmx_vla](#9-openarmx_vla) | VLA data collection, model training, and online inference |
-| [openclaw_skill_openarmx_motion_player](#10-openclaw_skill_openarmx_motion_player) | OpenClaw natural-language motion playback skill |
+| [Agility-Robotic-Arm](https://github.com/foxtech-robotics/Agility-Robotic-Arm) | Agility series robots information |
+| [OpenFleX](https://github.com/foxtech-robotics/OpenFleX) | The description of hardware control, VR teleoperation and<br>subsystem operation for the OpenFlex whole-body robot system |
+| [openarmx_description](https://github.com/foxtech-robotics/openarmx_description) | Robot URDF/Xacro description and 3D models |
+| [openarmx_ros2](https://github.com/foxtech-robotics/openarmx_ros2) | Core ROS 2 library and bringup configuration (meta-package) |
+| [openarmx_motor_manager](https://github.com/foxtech-robotics/openarmx_motor_manager) | GUI-based motor management and CAN interface tool |
+| [openarmx_teleop_bimanual](https://github.com/foxtech-robotics/openarmx_teleop_bimanual) | Arm-to-arm dual-arm teleoperation |
+| [openarmx_teleop_exo](https://github.com/foxtech-robotics/openarmx_teleop_exo) | Exoskeleton device teleoperation bridge |
+| [openarmx_teleop_vr](https://github.com/foxtech-robotics/openarmx_teleop_vr) | VR controller teleoperation pipeline |
+| [openarmx_teleop_vr_apk](https://github.com/foxtech-robotics/openarmx_teleop_vr_apk) | VR device-side bridge APK installer |
+| [openarmx_tools](https://github.com/foxtech-robotics/openarmx_tools) | Debugging, teaching, and parameter tuning toolkit |
+| [openarmx_vla](https://github.com/foxtech-robotics/openarmx_vla) | VLA data collection, model training, and online inference |
+| [openclaw_skill_openarmx_motion_player](https://github.com/foxtech-robotics/openclaw_skill_openarmx_motion_player) | OpenClaw natural-language motion playback skill |
 
 ## Partners
 <p dir="auto">
