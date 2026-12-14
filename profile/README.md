@@ -2,27 +2,27 @@
   <img src="img/logo.png" alt="Foxtech Robot" width="600">
 </p>
 
-About FOXTECH
+About FOXTECH<br>
 Founded in Hong Kong in 2010, FOXTECH has accumulated over a decade of profound technological expertise and global market presence. Today, it has evolved into an international high-tech corporate group integrating cutting-edge intelligent equipment R&D, advanced system integration, and global supply chain synergy.
 
 Headquartered in Hong Kong as its global headquarters and innovation and commercial hub, the Group draws on Shenzhen, China’s frontier for technological innovation, and Tianjin, a national core base for advanced manufacturing, to build an integrated cross‑regional strategic ecosystem spanning production, academia, research, sales and after‑sales service.
 
 FOXTECH remains dedicated to the deep convergence of advanced automation control, specialized unmanned equipment, and artificial intelligence, delivering highly reliable, modular, turnkey intelligent solutions to research institutions, smart manufacturing enterprises, and commercial sectors worldwide.
 
-About FOXTECH ROBOT (Tianjin Intelligent Robotics Industrial Base)
+About FOXTECH ROBOT (Tianjin Intelligent Robotics Industrial Base)<br>
 Embodied AI: Reshaping Physical Productivity
 
 As the pioneering arm of FOXTECH Group in the strategic robotics sector, FOXTECH ROBOT is established in Tianjin, China’s core hub for advanced manufacturing and research. It operates as the Group’s dedicated center for the innovation and intelligent manufacturing of Embodied AI Robotics and high-performance robotic arm systems.
 
 The company operates a state-of-the-art industrial base spanning over 8,000 square meters, comprising an embodied intelligence algorithm center, high-precision calibration laboratories, full-process assembly workshops, and industrial-grade dynamic and static testing fields. It has full in-house R&D, manufacturing and delivery capabilities, ranging from core component integration and robot platform configuration design to systematic hardware and software joint commissioning.
 
-Core Business Pillars:
-Embodied AI Robotic System R&D
-Fusing multimodal foundation models, high-precision spatial perception, and autonomous motion planning algorithms to empower robots with adaptive operational capabilities and seamless human-robot collaboration.
-High-Dexterity Industrial & Commercial Robotic Arms
+Core Business Pillars:<br>
+Embodied AI Robotic System R&D<br>
+Fusing multimodal foundation models, high-precision spatial perception, and autonomous motion planning algorithms to empower robots with adaptive operational capabilities and seamless human-robot collaboration.<br>
+High-Dexterity Industrial & Commercial Robotic Arms<br>
 Engineering lightweight robotic arms with high payload-to-weight ratios, extensively serving flexible industrial manufacturing, specialized operations, and academic/R&D secondary development.
-Scaled Assembly & Agile Manufacturing Delivery
-Leveraging robust supply chain orchestration across its 8,000-square-meter facility alongside stringent, aerospace/industrial-grade quality control standards, ensuring premium customized (OEM/ODM) and mass-production delivery for strategic clients globally.
+Scaled Assembly & Agile Manufacturing Delivery<br>
+Leveraging robust supply chain orchestration across its 8,000-square-meter facility alongside stringent, aerospace/industrial-grade quality control standards, ensuring premium customized (OEM/ODM) and mass-production delivery for strategic clients globally.<br>
 Looking ahead, FOXTECH ROBOT will continue to leverage the Group’s international network and anchor its growth in the Tianjin manufacturing base to push the frontiers of Embodied AI, accelerating the transition of advanced intelligent robots from laboratory research to scalable industrial deployment.
 
 <p dir="auto">
